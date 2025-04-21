@@ -1,5 +1,6 @@
-Recording of how to create a new branch, start this process, pro-tips:
+27 minute Recording of how to create a new branch, start this process, pro-tips: https://t-mobile.zoom.us/rec/share/6RJvHPNrdLD0NFeLZGFEPXwOfbYuA8PgThcdZeZ8jsZ4u-yGDPoolbov4WqUwmLM.6S0jAHzlfXKLtZM5?startTime=1745249032000
 
+# Getting Started
 Open up 3 things , for example for Footer on Web Criteria:
 
 1. Current magentaa11y entry: https://www.magentaa11y.com/checklist-web/footer/
@@ -12,7 +13,7 @@ Open up 3 things , for example for Footer on Web Criteria:
   * copy text from here (headings, lists)
 
 
-Good, already finished examples to look at will be:
+## Good, already finished examples to look at will be:
 Web:
 - Button
 - Header
