@@ -1,3 +1,5 @@
+Recording of how to create a new branch, start this process, pro-tips:
+
 Open up 3 things , for example for Footer on Web Criteria:
 
 1. Current magentaa11y entry: https://www.magentaa11y.com/checklist-web/footer/
