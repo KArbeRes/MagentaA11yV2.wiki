@@ -10,3 +10,14 @@ Open up 3 things , for example for Footer on Web Criteria:
   * copy the condensed / gherkin from here
 3. The magentaa11y RAW markdown for that criteria file: https://raw.githubusercontent.com/tmobile/magentaA11y/refs/heads/main/_checklist-web/footer.md
   * copy text from here (headings, lists)
+
+
+Good, already finished examples to look at will be:
+Web:
+- Button
+- Header
+- Navigation
+- Basic Web page
+
+Native 
+- Button
