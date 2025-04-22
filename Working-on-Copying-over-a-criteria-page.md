@@ -7,7 +7,7 @@ Open up 3 things , for example for Footer on Web Criteria:
   * copy videos from here
   * copy images from here
   * copy code snippets and live HTML examples from here
-2. Magentaa11y criteria in the copy panel: https://www.magentaa11y.com/web/ (check the crieria you are working on)
+2. Magentaa11y criteria in the copy panel: https://www.magentaa11y.com/web/ (check the criteria you are working on)
   * copy the condensed / gherkin from here
 3. The magentaa11y RAW markdown for that criteria file: https://raw.githubusercontent.com/tmobile/magentaA11y/refs/heads/main/_checklist-web/footer.md
   * copy text from here (headings, lists)
